@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Environment secrets (NEVER commit this!)
+.env
+
+# TypeScript build output
+dist/
+
+# Playwright test artifacts
+test-results/
+playwright-report/
+screenshots/
+
+# IDE and OS files
+.vscode/
+.idea/
+*.DS_Store
+Thumbs.db
